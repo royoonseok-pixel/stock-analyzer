@@ -30,7 +30,7 @@
 
 ```bash
 # 1. 저장소 클론
-git clone https://github.com/<본인GitHub아이디>/stock-analyzer.git
+git clone https://github.com/royoonseok-pixel/stock-analyzer.git
 cd stock-analyzer
 
 # 2. 가상환경 생성 및 활성화 (macOS / Linux)
