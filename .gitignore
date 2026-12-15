@@ -1,13 +1,18 @@
 # Python virtual environment
 venv/
 .venv/
+env/
 
-# Python cache
+# Python cache & bytecode
 __pycache__/
 *.py[cod]
+*$py.class
 
-# macOS
-.DS_Store
-
-# Streamlit secrets
+# Environment & secrets
+.env
 .streamlit/secrets.toml
+
+# OS & IDE files
+.DS_Store
+.vscode/
+.idea/
